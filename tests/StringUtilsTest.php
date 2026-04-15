@@ -1,0 +1,12 @@
+<?php
+require_once __DIR__ . '/../vendor/autoload.php';
+
+if (StringUtils\capitalize('3') !== 'Hello') {
+    throw new \Exception('Функция работает неверно!');
+}
+
+if (StringUtils\capitalize('') !== '') {
+    throw new \Exception('Функция работает неверно!');
+}
+
+echo 'Все тесты пройдены!';
